@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <title>Ayush Mohapatra portfolio</title>
-<meta name="description" content="I write, design and edit social content for Meckeys and Arixa, two gaming gear brands in India. Launch films, motion graphics, series and LinkedIn writing.">
+<meta name="description" content="I write, design and edit social content for Meckeys and Arixa, two gaming gear brands in India. Launch films, carousels, motion graphics, series and LinkedIn writing.">
 <link rel="canonical" href="https://nirvanta.github.io/">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
-<meta name="theme-color" content="#ff4a1c">
-<meta property="og:type" content="website"><meta property="og:url" content="https://nirvanta.github.io/"><meta property="og:title" content="Ayush Mohapatra portfolio"><meta property="og:description" content="I write, design and edit social content for Meckeys and Arixa, two gaming gear brands in India. Launch films, motion graphics, series and LinkedIn writing.">
-<meta property="og:image" content="https://nirvanta.github.io/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The name Ayush in giant letters filled with battlefield footage, on orange">
+<meta name="theme-color" content="#0a251f">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nirvanta.github.io/"><meta property="og:title" content="Ayush Mohapatra portfolio"><meta property="og:description" content="I write, design and edit social content for Meckeys and Arixa, two gaming gear brands in India. Launch films, carousels, motion graphics, series and LinkedIn writing.">
+<meta property="og:image" content="https://nirvanta.github.io/share.jpg?2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The name Ayush in giant letters filled with battlefield footage, on dark green">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@900&display=swap">
 <style>
-:root{color-scheme:light;--ink:#14100e;--bone:#f4efe9;--hot:#ff4a1c;--mint:#c4e5d9;--red:#6a1914;--g:max(5vw,16px);--vh:100svh}
+:root{color-scheme:dark;--ink:#0a0c0e;--bone:#f1efec;--lit:#a5e3d0;--g:max(5vw,16px);--vh:100svh}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--ink);scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--bone);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,.big,.post h3{font-family:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif;font-weight:900;line-height:.88;margin:0;letter-spacing:-.005em;text-wrap:balance}
 h1{font-size:clamp(46px,6.4vw,96px)}h2{font-size:clamp(54px,8.6vw,136px)}h3{font-size:18px;line-height:1.25;margin:0;font-weight:600}
 p{margin:0;max-width:56ch}a{color:inherit;text-underline-offset:3px}img,video,canvas{display:block;max-width:100%}figure{margin:0}
-:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+:focus-visible{outline:3px solid var(--lit);outline-offset:3px}
 .skip{position:fixed;left:16px;top:-80px;z-index:20;background:var(--bone);color:var(--ink);padding:12px 18px}.skip:focus{top:16px}
 .track{position:relative}.stick{position:sticky;top:0;height:var(--vh);overflow:hidden;overflow:clip}.stick>canvas{position:absolute;inset:0;width:100%;height:100%}
 .over{position:absolute;inset:0;pointer-events:none}.over a,.over button{pointer-events:auto}
@@ -29,74 +29,83 @@ p{margin:0;max-width:56ch}a{color:inherit;text-underline-offset:3px}img,video,ca
 .lede{font-size:clamp(17px,1.5vw,21px)}
 
 /* opening: the name is a window */
-.hero{height:calc(var(--vh)*5.6);background:var(--hot)}.hero .stick{background:var(--hot)}
-.intro{height:var(--vh);display:flex;flex-direction:column;justify-content:space-between;color:var(--ink);padding-block:18px 92px}
+.hero{height:calc(var(--vh)*5.6);background:#04100d}.hero .stick,.end .stick{background:radial-gradient(85% 75% at 78% 0%,#114035 0,#0a251f 45%,#04100d 100%)}
+.intro{height:var(--vh);display:flex;flex-direction:column;justify-content:space-between;padding-block:18px 92px}
 .bar{display:flex;justify-content:space-between;align-items:center;font-weight:600}.bar a{display:inline-flex;align-items:center;min-height:44px}
 .say{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:end}
 .cap{position:absolute;left:var(--g);right:var(--g);max-width:1000px}
 .cap{color:#fff;text-shadow:0 1px 2px #0006,0 0 34px #0009}
 .cap .big{font-size:clamp(50px,9vw,148px);line-height:.9}.cap .mid{text-wrap:balance;font:500 clamp(18px,1.9vw,26px)/1.45 "Instrument Sans",sans-serif;max-width:44ch}
 .cap .quote{font-size:clamp(25px,3.3vw,50px);line-height:1.2;letter-spacing:-.015em;max-width:24ch}.cap p{margin-top:18px}.cap .btn{text-shadow:none;margin-top:28px}#astra{scroll-margin-top:32vh}
-.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 26px;margin-top:22px;border:0;border-radius:999px;background:var(--hot);color:var(--ink);font:600 18px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}.btn:hover{background:var(--bone)}
-.cap .btn{background:var(--bone)}.cap .btn:hover{background:var(--hot)}.btn i{width:0;height:0;border:7px solid transparent;border-left:12px solid;border-right:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 26px;margin-top:22px;border:0;border-radius:999px;background:var(--lit);color:var(--ink);font:600 18px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}.btn:hover{background:var(--bone)}
+.cap .btn{background:var(--bone)}.cap .btn:hover{background:var(--lit)}.btn i{width:0;height:0;border:7px solid transparent;border-left:12px solid;border-right:0}
 
 /* clips */
 .clip{display:block;position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:9/16;text-decoration:none}
 .clip video{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.clip:hover video{transform:scale(1.04)}
-.clip span{position:absolute;left:12px;bottom:12px;padding:9px 15px;border-radius:99px;background:var(--bone);color:var(--ink);font-weight:600;font-size:15px;line-height:1.2;transition:background .2s}.clip:hover span,.clip:focus-visible span{background:var(--hot)}
+.clip span{position:absolute;left:12px;bottom:12px;padding:9px 15px;border-radius:99px;background:var(--bone);color:var(--ink);font-weight:600;font-size:15px;line-height:1.2;transition:background .2s}.clip:hover span,.clip:focus-visible span{background:var(--lit)}
 figcaption{padding-top:14px}figcaption p{opacity:.78;font-size:16px;margin-top:4px}
 
 /* film strip */
-.strip{background:#050505}.strip .stick{display:flex;align-items:center;padding-bottom:60px;perspective:1500px}
+.strip{background:radial-gradient(70% 90% at 0% 100%,#0c2a23 0,#071411 48%,#040706 100%)}.strip .stick{display:flex;align-items:center;padding-bottom:60px;perspective:1500px}
 .row{display:flex;gap:clamp(18px,2.4vw,38px);padding-inline:var(--g);will-change:transform;align-items:flex-start}
 .row>*{flex:none}.row figure{width:min(calc((min(var(--vh),1000px) - 250px)*.5625),78vw)}.row .lead{width:min(560px,82vw);align-self:center}.lead p{margin-top:20px}
 .row .feed{width:min(620px,84vw);align-self:center}.feed div{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.feed img{border-radius:10px;aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s}.feed a:hover img{transform:translateY(-6px)}
 
 /* deck */
-.deck{background:var(--mint);color:var(--ink);height:calc(var(--vh)*1.9)}.deck .stick{display:grid;grid-template-rows:auto 1fr;padding:clamp(36px,7vh,80px) var(--g) 0;gap:10px}
-.deck h2{font-size:clamp(46px,6.8vw,108px)}.fan{position:relative}.fan img{position:absolute;left:50%;top:46%;width:clamp(170px,19vw,290px);aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin:0;translate:-50% -50%;box-shadow:0 14px 34px #14100e33}
+.deck{background:#04100d;height:calc(var(--vh)*1.9)}.deck .stick{background:radial-gradient(75% 80% at 50% 105%,#15493c 0,#0a251f 48%,#04100d 100%)}.deck .stick{display:grid;grid-template-rows:auto 1fr;padding:clamp(36px,7vh,80px) var(--g) 0;gap:10px}
+.deck h2{font-size:clamp(46px,6.8vw,108px)}.fan{position:relative}.fan img{position:absolute;left:50%;top:46%;width:clamp(170px,19vw,290px);aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin:0;translate:-50% -50%;box-shadow:0 18px 44px #0009}
 
 /* keyboard */
-.key{height:calc(var(--vh)*3.2);background:var(--red)}.key .stick{background:radial-gradient(70% 62% at 50% 50%,#a12f26 0,#7d2019 55%,#5a1410 100%)}
+.key{height:calc(var(--vh)*3.2);background:#120406}.key .stick{background:radial-gradient(62% 70% at 50% 50%,#3a0b10 0,#24070b 55%,#120406 100%)}
 .side{position:absolute;width:min(430px,34vw)}.side p{margin-top:18px}
 
 /* switch */
-.sw{background:#0d0d0e;height:calc(var(--vh)*2.1)}.sw .stick{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:4vw;padding-inline:var(--g)}.sw .stick>canvas{position:static;width:100%;height:auto;aspect-ratio:9/7}
+.sw{background:#101215;height:calc(var(--vh)*2.1)}.sw .stick{background:radial-gradient(70% 80% at 30% 50%,#242a31 0,#191d22 50%,#121417 100%)}.sw .stick{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:4vw;padding-inline:var(--g)}.sw .stick>canvas{mix-blend-mode:lighten;position:static;width:100%;height:auto;aspect-ratio:9/7}
 .sw p{margin-top:18px}.sw .btn{margin-top:26px}
 
 /* wall */
-.wall{background:var(--bone);color:var(--ink);padding-block:clamp(70px,12vh,140px);overflow:clip}
+.wall{background:linear-gradient(180deg,#1a070b,#220a0f 40%,#0d0406);padding-block:clamp(70px,12vh,140px);overflow:clip}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.6vw,40px);margin-top:clamp(36px,7vh,80px)}.col{display:grid;gap:clamp(22px,4vw,56px);align-content:start;will-change:transform}
-.onig{margin-top:clamp(40px,8vh,90px)}.covs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,22px);margin-top:18px}.covs img{width:100%;border-radius:14px;aspect-ratio:3/4;object-fit:cover;transition:transform .4s}.covs a:hover img{transform:translateY(-6px)}
+.onig{margin-top:clamp(40px,8vh,90px)}.covs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,22px);margin-top:18px}.covs img{width:100%;border-radius:14px;aspect-ratio:3/4;object-fit:cover;transition:transform .4s}.covs a:hover img{transform:translateY(-6px)}
 
-/* two sites, one turning frame */
-.sites{background:var(--ink);height:calc(var(--vh)*3.4)}.sites .stick{perspective:1700px;display:grid;place-items:center end;padding-inline:var(--g)}
-.flip{position:relative;width:min(60vw,1000px);aspect-ratio:1280/790;transform-style:preserve-3d}.flip a{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;overflow:hidden;background:#fff}.flip a+a{transform:rotateX(180deg)}.flip img{width:100%;height:100%;object-fit:cover;object-position:top}
-.sites .side{left:var(--g);width:min(400px,28vw)}.sites h2{font-size:clamp(48px,6vw,96px)}
+/* carousels: slides joined edge to edge, pulled sideways by the scroll */
+.caro{background:linear-gradient(180deg,#0e1013,#0b1a17 30%,#170a10 68%,#1a070b);padding-block:clamp(70px,12vh,140px) clamp(30px,6vh,70px);overflow:clip}
+.rail{display:flex;gap:clamp(28px,4vw,64px);width:max-content;padding-inline:var(--g);margin-top:clamp(40px,8vh,84px);will-change:transform}
+.set{flex:none}.set figcaption{padding:16px 0 0;width:max-content;max-width:min(62ch,100%)}.slides{display:flex;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 24px 60px #0008}.slides>*{flex:none;width:clamp(230px,min(23vw,46vh),400px);aspect-ratio:4/5;object-fit:cover}
+
+/* brand sites: three phones, the middle one scrolls */
+.site{height:calc(var(--vh)*2.5)}.site .stick{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:4vw;padding:0 var(--g) 60px}.site.flipd .stick{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.site.flipd .phones{order:-1}
+.site{background:#030b09}.site .stick{background:radial-gradient(60% 75% at 74% 50%,#113b32 0,#08201b 50%,#030b09 100%)}.site.flipd{background:#0d0305}.site.flipd .stick{background:radial-gradient(60% 75% at 28% 50%,#3d0f1a 0,#21080f 50%,#0d0305 100%)}
+.site h2{font-size:clamp(54px,6.6vw,108px)}.site p{margin-top:18px}
+.phones{--w:min(calc((var(--vh) - 190px)*.52),23vw);display:flex;justify-content:center;align-items:center;perspective:1500px;border-radius:30px}
+.ph{flex:none;display:block;width:calc(var(--w)*.82);aspect-ratio:780/1500;border-radius:calc(var(--w)*.1);background:#111;box-shadow:0 0 0 1px #ffffff2b,0 0 0 7px #08090a,0 0 0 8px #ffffff1c,0 40px 80px #000a;will-change:transform}.ph i{display:block;height:100%;overflow:hidden;clip-path:inset(0 round calc(var(--w)*.1));border-radius:inherit}.ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.ph.mid{width:var(--w);z-index:2;margin-inline:calc(var(--w)*-.16)}.ph.mid img{height:auto;will-change:transform}
+.feed2{background:linear-gradient(180deg,#0d0305,#200811 30%,#1a0710 70%,#0a0a10);padding-block:clamp(60px,10vh,120px) clamp(70px,12vh,140px);overflow:clip}.feed2 h2{font-size:clamp(50px,7.4vw,120px)}.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.6vw,40px);margin-top:clamp(48px,9vh,100px);}
 
 /* posts */
-.write{background:var(--bone);color:var(--ink);padding-block:clamp(70px,12vh,140px)}
+.write{background:linear-gradient(180deg,#0a0a10,#0c1220 35%,#080a10);padding-block:clamp(70px,12vh,140px)}
 .post{position:sticky;top:clamp(16px,6vh,60px);margin-top:36px;min-height:min(640px,calc(var(--vh) - 130px));border-radius:26px;padding:clamp(24px,4.4vw,64px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(24px,5vw,72px);transform-origin:50% 0}
 .post h3{font-size:clamp(42px,6.2vw,98px)}.post div{align-self:end}.post div p{font-size:clamp(16px,1.35vw,19px)}.post div p+p{margin-top:12px}.post>a{grid-column:2;font-weight:600;min-height:50px;display:inline-flex;align-items:center}
-.pa{background:var(--hot)}.pb{background:var(--ink);color:var(--bone)}.pc{background:var(--mint)}
-.talks{scroll-margin-top:8vh;margin-top:clamp(80px,16vh,170px)}.talk{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,6fr) minmax(0,4fr);gap:10px 28px;padding-block:28px;border-top:2px solid var(--ink);align-items:baseline}.talk .big{font-size:clamp(34px,4.6vw,72px)}.talks h2{margin-bottom:36px}
+.post{box-shadow:0 -14px 40px #0006,inset 0 0 0 1px #ffffff14}.pa{background:linear-gradient(140deg,#134438,#092019 70%)}.pb{background:linear-gradient(140deg,#451320,#1c080e 70%)}.pc{background:linear-gradient(140deg,#1b2f55,#0b1324 70%)}
+.talks{scroll-margin-top:8vh;margin-top:clamp(80px,16vh,170px)}.talk{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,6fr) minmax(0,4fr);gap:10px 28px;padding-block:28px;border-top:1px solid #ffffff2e;align-items:baseline}.talk .big{font-size:clamp(34px,4.6vw,72px)}.talks h2{margin-bottom:36px}
 
 /* dots */
-.dots{background:var(--ink);height:calc(var(--vh)*2.1)}.dots .stick{display:grid;grid-template-rows:auto 1fr;padding:clamp(28px,5vh,56px) var(--g) 84px;gap:22px}.dots .stick>canvas{position:static;height:100%}
-.dhead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px 40px;align-items:end}.dhead h2{font-size:clamp(64px,11vw,180px);color:var(--hot)}
-.cyn{background:var(--ink);padding-block:clamp(60px,10vh,120px)}.cyn .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:6vw;align-items:center}.cyn p{margin-top:20px}
+.dots{background:#080a10;height:calc(var(--vh)*2.1)}.dots .stick{background:radial-gradient(80% 70% at 50% 110%,#162647 0,#0c1322 50%,#080a10 100%)}.dots .stick{display:grid;grid-template-rows:auto 1fr;padding:clamp(28px,5vh,56px) var(--g) 84px;gap:22px}.dots .stick>canvas{position:static;height:100%}
+.dhead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px 40px;align-items:end}.dhead h2{font-size:clamp(64px,11vw,180px);color:var(--lit)}
+.cyn{background:linear-gradient(180deg,#0c1322,#080a10);padding-block:clamp(60px,10vh,120px)}.cyn .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:6vw;align-items:center}.cyn p{margin-top:20px}
 
 /* tools */
-.tools{background:var(--mint);color:var(--ink);padding-block:clamp(56px,10vh,110px);overflow:clip}.tools ul{list-style:none;margin:0;padding:0;display:flex;gap:.34em;white-space:nowrap;width:max-content;font-size:clamp(64px,11vw,176px);will-change:transform}.tools ul+ul{margin-top:.02em}.tools li:not(:last-child)::after{content:",";}.tools p{margin-top:30px}
+.tools{background:linear-gradient(180deg,#080a10,#081a16 60%,#04100d);padding-block:clamp(56px,10vh,110px);overflow:clip}.tools ul{list-style:none;margin:0;padding:0;display:flex;gap:.34em;white-space:nowrap;width:max-content;font-size:clamp(64px,11vw,176px);will-change:transform}.tools ul+ul{margin-top:.02em}.tools li:not(:last-child)::after{content:",";}.tools p{margin-top:30px}
 
 /* close */
-.end{height:calc(var(--vh)*2.6);background:var(--hot)}.end .stick{background:var(--hot)}.last{position:absolute;bottom:0;left:0;right:0;color:var(--ink);padding-block:0 96px}.last .say{align-items:end}.last .btn{background:var(--ink);color:var(--bone);margin:12px 0 6px;max-width:100%;padding:0 22px}.reach p a{display:inline-flex;align-items:center;min-height:44px;margin-right:26px;font-weight:600}.last .btn:hover{background:var(--bone);color:var(--ink)}
+.end{height:calc(var(--vh)*2.6);background:#04100d}.last{position:absolute;bottom:0;left:0;right:0;padding-block:0 112px}.last .say{align-items:end}.last .btn{background:var(--bone);margin:12px 0 6px;max-width:100%;padding:0 22px}.reach p a{display:inline-flex;align-items:center;min-height:44px;margin-right:26px;font-weight:600}.last .btn:hover{background:var(--lit)}
 
 /* the edit timeline */
-.tl{position:fixed;z-index:10;left:50%;bottom:14px;translate:-50% 0;width:min(860px,calc(100% - 32px));display:flex;align-items:center;gap:14px;background:#14100ef2;border:1px solid #ffffff24;border-radius:14px;padding:7px 9px 7px 16px;color:var(--bone)}
+.tl{position:fixed;z-index:10;left:50%;bottom:14px;translate:-50% 0;width:min(860px,calc(100% - 32px));display:flex;align-items:center;gap:14px;background:#0b0d0ff0;border:1px solid #ffffff24;border-radius:14px;padding:7px 9px 7px 16px;color:var(--bone)}
 .tl output{font-variant-numeric:tabular-nums;font-weight:500;font-size:15px;width:74px;flex:none}
-.clips{position:relative;display:flex;gap:3px;flex:1;height:44px}.clips a{flex:1 1 0;display:flex;align-items:center;justify-content:center;border-radius:7px;font-size:14px;font-weight:600;text-decoration:none;overflow:hidden;color:var(--bone);background:color-mix(in srgb,var(--c) 34%,#14100e);transition:background .25s,color .25s}.clips a:hover,.clips a[aria-current]{background:var(--c);color:var(--ink)}
-.clips b{position:absolute;top:-5px;bottom:-5px;left:0;width:3px;margin-left:-1.5px;border-radius:3px;background:#fff;box-shadow:0 0 0 2px #14100e;pointer-events:none}
+.clips{position:relative;display:flex;gap:3px;flex:1;height:44px}.clips a{flex:1 1 0;display:flex;align-items:center;justify-content:center;border-radius:7px;font-size:14px;font-weight:600;text-decoration:none;overflow:hidden;color:var(--bone);background:color-mix(in srgb,var(--c) 26%,#0d1012);transition:background .25s,color .25s}.clips a:hover,.clips a[aria-current]{background:var(--c);color:var(--ink)}
+.clips b{position:absolute;top:-5px;bottom:-5px;left:0;width:3px;margin-left:-1.5px;border-radius:3px;background:#fff;box-shadow:0 0 0 2px #0d1012;pointer-events:none}
 
 dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100%;height:100%;color:var(--bone)}dialog::backdrop{background:#050505f0}dialog[open]{display:grid;place-items:center;grid-template-rows:auto 1fr;gap:10px;padding:12px 16px 20px}dialog header{display:flex;justify-content:space-between;align-items:center;width:min(720px,100%);font-weight:600}dialog video{height:calc(100vh - 100px);height:calc(100dvh - 100px);max-width:100%;border-radius:12px;background:#000}dialog button{min-height:44px;padding:0 20px;border-radius:99px;border:0;background:var(--bone);color:var(--ink);font:600 16px "Instrument Sans",sans-serif;cursor:pointer}
 
@@ -104,19 +113,19 @@ dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:1
  .say,.dhead,.cyn .in,.post,.talk{grid-template-columns:minmax(0,1fr)}.post>a{grid-column:1}.post{gap:18px;min-height:0;border-radius:20px}.post div{align-self:start}.talk{gap:6px}
  .intro{padding-bottom:88px}.say{gap:14px}
  .tl{gap:8px;padding:5px 6px}.tl output{display:none}.clips a{font-size:0;height:44px}.clips a[aria-current]{flex:2.6 1 0;font-size:14px}
- .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.covs{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .col:last-child{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.clip span{font-size:0;width:42px;height:42px;padding:0}.clip span::after{content:"";position:absolute;left:17px;top:13px;border:8px solid transparent;border-left:12px solid var(--ink);border-right:0}
+ .cols,.reels{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .col:last-child .clip,.reels figure:last-child .clip{aspect-ratio:4/5}.cols .col:last-child,.reels figure:last-child{grid-column:1/-1}.cols .col:last-child{margin-top:34px}.clip span{font-size:0;width:42px;height:42px;padding:0}.clip span::after{content:"";position:absolute;left:17px;top:13px;border:8px solid transparent;border-left:12px solid var(--ink);border-right:0}
  .strip .clip span{font-size:15px;width:auto;height:auto;padding:9px 15px}.strip .clip span::after{display:none}
- .side{left:var(--g)!important;right:var(--g)!important;width:auto}.key .side{background:#5a1410;padding:20px;border-radius:16px}
+ .side{left:var(--g)!important;right:var(--g)!important;width:auto}.key .side{left:0!important;right:0!important;padding:90px var(--g);margin-top:-90px;background:linear-gradient(180deg,#19060900,#190609eb 26%,#190609eb 74%,#19060900)}
  .sw .stick{grid-template-columns:minmax(0,1fr);align-content:center;gap:8px}
- .sites{height:auto;display:flex;flex-direction:column;padding:clamp(56px,10vh,110px) var(--g) 40px;overflow:clip}.sites .stick,.sites .over,.sites .flip{display:contents}
- .sites .flip a{position:relative;inset:auto;transform:none;backface-visibility:visible;-webkit-backface-visibility:visible;aspect-ratio:1280/790;order:1}.sites .flip a+a{order:3}.sites .side{position:static;width:auto;max-width:none;order:2;padding:22px 0 72px}.sites .side+.side{order:4;padding-bottom:30px}
+ .rail{width:auto;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;gap:22px}.rail::-webkit-scrollbar{display:none}.slides>*{width:64vw}.set figcaption{position:sticky;left:0;width:calc(100vw - 2*var(--g))}
+ .site{height:auto}.site .stick,.site.flipd .stick{position:relative;height:auto;grid-template-columns:minmax(0,1fr);gap:44px;padding-block:clamp(56px,10vh,100px)}.site.flipd .phones{order:0}.phones{--w:54vw;margin-inline:calc(var(--g)*-1);overflow:clip;overflow-clip-margin:0;padding-block:24px 60px}
  .deck{height:calc(var(--vh)*3.2)}.fan img{width:min(62vw,280px);top:42%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.clip video,.feed img,.covs img{transition:none}}
-.still .hero,.still .key,.still .sites,.still .deck,.still .sw,.still .dots,.still .end{height:auto}
-.still .stick{position:relative}.still .over{position:relative}.still .hero .over{margin-top:calc(var(--vh)*-1)}.still .cap{color:var(--ink);text-shadow:none}.still .cap,.still .side,.still .last{position:relative;top:auto!important;left:auto!important;right:auto!important;width:auto;padding:28px var(--g)}.still .last{padding-bottom:110px}
+.still .hero,.still .key,.still .site,.still .deck,.still .sw,.still .dots,.still .end{height:auto}
+.still .stick{position:relative}.still .over{position:relative}.still .hero .over{margin-top:calc(var(--vh)*-1)}.still .cap{text-shadow:none}.still .cap,.still .side,.still .last{position:relative;top:auto!important;left:auto!important;right:auto!important;width:auto;padding:28px var(--g)}.still .last{padding-bottom:110px}
 .still .strip .stick,.still .deck .stick{height:auto;min-height:var(--vh);overflow-x:auto}.still .fan{min-height:420px}.still .post{position:relative;top:0}
-.still .sites .stick{height:auto;padding-block:40px;perspective:none;display:block}.still .sites .side{padding-inline:var(--g)}.still .flip{aspect-ratio:auto;width:auto;display:grid;gap:20px;transform-style:flat}.still .flip a{position:relative;transform:none!important}
+.still .site .stick{height:auto;padding-block:60px}.still .rail{width:auto;overflow-x:auto}
 </style>
 </head>
 <body>
@@ -127,7 +136,7 @@ dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:1
   <div class="over">
     <div class="intro pad">
       <div class="bar"><span>Ayush Mohapatra</span><a href="https://www.linkedin.com/in/ayush-raj-mohapatra-9838761b8">LinkedIn</a></div>
-      <div class="say" id="say"><h1>I make social content that shows products off.</h1><p class="lede">I write, design and edit content for Meckeys and Arixa, two gaming gear brands in India. I’ve also worked in the founder’s office at The Mirage Store and at Cynchrony.</p></div>
+      <div class="say" id="say"><h1>I make products worth watching.</h1><p class="lede">I write, design and edit social content for Meckeys and Arixa, two gaming gear brands in India. I’ve also worked in the founder’s office at The Mirage Store and at Cynchrony.</p></div>
     </div>
     <div class="cap" style="top:43%"><p class="big">Every era has its own battlefield.</p><p class="mid">The opening line of my launch film for the Arixa Astra gaming mouse</p></div>
     <div class="cap" style="top:61%"><p class="mid quote">“What if we connected the world of ancient warriors with modern esports?”</p><p class="mid">That was the idea, as <a href="https://www.linkedin.com/posts/ayush-raj-mohapatra-9838761b8_creativedirection-brandfilm-videoediting-activity-7516368492355522560--Koe">I wrote on LinkedIn</a>.</p></div>
@@ -156,15 +165,29 @@ dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:1
 <section class="track sw" id="switch"><div class="stick"><canvas id="swc" role="img" aria-label="A keyboard switch separating into top housing, stem, spring and bottom housing"></canvas>
   <div><h2>Switch School</h2><p class="lede">Episode 1 of a series I developed: what separates linear, tactile and clicky switches, with force curves.</p><a class="btn play" href="media/switch-school.mp4" data-title="Switch School, episode 1"><i></i>Play episode 1</a></div></div></section>
 
-<section class="wall pad" id="wall"><div class="in"><h2>More from Meckeys</h2><div class="cols"><div class="col"><figure><a class="clip" href="media/whats-in-the-box.mp4" data-title="What’s in the Box, episode 4"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/whats-in-the-box.jpg" src="media/whats-in-the-box.mp4"></video><span>Play What’s in the Box, episode 4</span></a><figcaption><h3>What’s in the Box, episode 4</h3><p>An unboxing format with the same opening and close each time</p></figcaption></figure><figure><a class="clip" href="media/diwali-gear.mp4" data-title="Level up your game"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/diwali-gear.jpg" src="media/diwali-gear.mp4"></video><span>Play Level up your game</span></a><figcaption><h3>Level up your game</h3><p>Diwali 2026 sale: a keyboard and two mice, one after another</p></figcaption></figure></div><div class="col"><figure><a class="clip" href="media/vxe-r1.mp4" data-title="VXE R1"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/vxe-r1.jpg" src="media/vxe-r1.mp4"></video><span>Play VXE R1</span></a><figcaption><h3>VXE R1</h3><p>A motion graphic that draws the mouse from its outline. <a href="https://www.instagram.com/meckeyshq/reel/DgH6DFQyq0R/">See the live post</a></p></figcaption></figure><figure><a class="clip" href="media/diwali-aula.mp4" data-title="Only 3 days left"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/diwali-aula.jpg" src="media/diwali-aula.mp4"></video><span>Play Only 3 days left</span></a><figcaption><h3>Only 3 days left</h3><p>Diwali 2026 sale: a countdown ad for the Aula M75</p></figcaption></figure></div><div class="col"><figure><a class="clip" href="media/arion-frost.mp4" data-title="Arion Frost"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/arion-frost.jpg" src="media/arion-frost.mp4"></video><span>Play Arion Frost</span></a><figcaption><h3>Arion Frost</h3><p>The 3D rotation you just scrolled through, with sound off</p></figcaption></figure><figure><a class="clip" href="media/diwali-mats.mp4" data-title="20% off mats"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/diwali-mats.jpg" src="media/diwali-mats.mp4"></video><span>Play 20% off mats</span></a><figcaption><h3>20% off mats</h3><p>Diwali 2026 sale: a price-led video for mousepads and desk mats</p></figcaption></figure></div></div><h3 class="onig">On Meckeys’ Instagram</h3><div class="covs"><a href="https://www.instagram.com/meckeyshq/reel/DfkAr-OpXJ9/"><img src="media/live-kb-dark.jpg" alt="Backlit black and grey keyboard on a blue desk mat" loading="lazy"></a><a href="https://www.instagram.com/meckeyshq/reel/DfUI03LJoZm/"><img src="media/live-kb-aula.jpg" alt="White, blue and orange keyboard on a dark grid" loading="lazy"></a><a href="https://www.instagram.com/meckeyshq/p/DeHZmeuJK4w/"><img src="media/live-giveaway.jpg" alt="Meckeys giveaway post with keyboard, mousepad and mouse" loading="lazy"></a><a href="https://www.instagram.com/meckeyshq/p/DdjLO8Jid5a/"><img src="media/live-keycaps.jpg" alt="Mint and white keycap set" loading="lazy"></a></div></div></section>
-
-<section class="track sites" id="websites">
-  <div class="stick"><div class="flip" id="flip"><a href="https://arixa.in/mouse/astra"><img src="media/site-arixa.jpg" alt="Astra product page on arixa.in"></a><a href="https://themirage.store/"><img src="media/site-mirage.jpg" alt="The Mirage Store home page in December 2026, with its Christmas sale banner"></a></div></div>
-  <div class="over">
-    <div class="side" style="top:9%"><h2>Two brand sites I helped build</h2><p class="lede"><a href="https://arixa.in/mouse/astra">arixa.in</a> is the home of the Astra and Arixa’s keyboards.</p></div>
-    <div class="side" style="top:62%"><h2>The Mirage Store</h2><p>An online luxury fashion and sneaker retailer in India. I was Founder’s Office Associate there from September 2025 to April 2026.</p><p>I managed e-commerce operations for more than 20,000 products across 20–30 brands, made social and promotional content, and handled customer orders. I also contributed to building <a href="https://themirage.store/">the site</a> and wrote blog articles for it.</p></div>
-  </div>
+<section class="caro" id="carousels"><div class="pad"><h2>Carousels for Meckeys and Arixa</h2></div>
+  <div class="rail"><figure class="set"><div class="slides"><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Arixa Astra, front view" poster="media/c-astra-1.jpg" src="media/c-astra-1.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="40g, pure control" poster="media/c-astra-2.jpg" src="media/c-astra-2.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Clicks and switches" poster="media/c-astra-3.jpg" src="media/c-astra-3.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Zero-lag wireless brain" poster="media/c-astra-4.jpg" src="media/c-astra-4.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Up to 30,000 DPI" poster="media/c-astra-5.jpg" src="media/c-astra-5.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="True 8K wireless" poster="media/c-astra-6.jpg" src="media/c-astra-6.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Precision scroll wheel" poster="media/c-astra-7.jpg" src="media/c-astra-7.mp4"></video><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Upgrade your main" poster="media/c-astra-8.jpg" src="media/c-astra-8.mp4"></video></div><figcaption><h3>Astra, part by part</h3><p>Arixa. Eight animated slides, one part of the mouse on each.</p></figcaption></figure></div>
+  <div class="rail"><figure class="set"><div class="slides"><img src="media/c-keycaps-1.jpg" alt="Valorant Single Shot keycaps, cover" loading="lazy" decoding="async"><img src="media/c-keycaps-2.jpg" alt="Purple Astra keycaps with the character behind them" loading="lazy" decoding="async"><img src="media/c-keycaps-3.jpg" alt="Brown and orange Breach keycaps" loading="lazy" decoding="async"><img src="media/c-keycaps-4.jpg" alt="Red and white Deadlock keycaps" loading="lazy" decoding="async"><img src="media/c-keycaps-5.jpg" alt="Black and blue KAY/O keycaps" loading="lazy" decoding="async"><img src="media/c-keycaps-6.jpg" alt="More variants available" loading="lazy" decoding="async"><img src="media/c-keycaps-7.jpg" alt="Explore more variants" loading="lazy" decoding="async"></div><figcaption><h3>Valorant keycaps</h3><p>Meckeys. Each slide pairs a character with the keycap set made for them.</p></figcaption></figure></div>
+  <div class="rail"><figure class="set"><div class="slides"><img src="media/c-grip-1.jpg" alt="A gloved red hand pulls a white web: swipe left" loading="lazy" decoding="async"><img src="media/c-grip-2.jpg" alt="The web carries on: more" loading="lazy" decoding="async"><img src="media/c-grip-3.jpg" alt="Still going: almost" loading="lazy" decoding="async"><img src="media/c-grip-4.jpg" alt="We built the ultimate high-grip base, so your gaming mousepad never shifts an inch" loading="lazy" decoding="async"></div><figcaption><h3>The grip teaser</h3><p>Arixa mousepads. One line runs across every slide, so you keep swiping to see what it’s holding.</p></figcaption></figure><figure class="set"><div class="slides"><video class="mv" muted loop playsinline preload="none" role="img" aria-label="Beyond Ordinary: top deskmats from 699 rupees" poster="media/c-beyond-1.jpg" src="media/c-beyond-1.mp4"></video><img src="media/c-beyond-2.jpg" alt="Mecmat Radiance and more" loading="lazy" decoding="async"><img src="media/c-beyond-3.jpg" alt="Mecmat Contour" loading="lazy" decoding="async"><img src="media/c-beyond-4.jpg" alt="Arixa mousepads" loading="lazy" decoding="async"></div><figcaption><h3>Beyond Ordinary</h3><p>Meckeys deskmats, December 2026. <a href="https://www.instagram.com/meckeyshq/p/DhVK2XAo3QZ/">See the live post</a></p></figcaption></figure></div>
+  <div class="rail"><figure class="set"><div class="slides"><img src="media/c-rk-1.jpg" alt="Royal Kludge R75 cover" loading="lazy" decoding="async"><img src="media/c-rk-2.jpg" alt="Three connection modes" loading="lazy" decoding="async"><img src="media/c-rk-3.jpg" alt="Pluggable metal knob" loading="lazy" decoding="async"><img src="media/c-rk-4.jpg" alt="Royal Kludge N80 low-profile cover" loading="lazy" decoding="async"><img src="media/c-rk-5.jpg" alt="What the N80 screen can show" loading="lazy" decoding="async"><img src="media/c-rk-6.jpg" alt="Tri-mode connectivity" loading="lazy" decoding="async"></div><figcaption><h3>Royal Kludge R75 and N80</h3><p>Meckeys. Two keyboards, with one feature to a slide.</p></figcaption></figure></div>
 </section>
+
+<section class="wall pad" id="wall"><div class="in"><h2>More from Meckeys</h2><div class="cols"><div class="col"><figure><a class="clip" href="media/whats-in-the-box.mp4" data-title="What’s in the Box, episode 4"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/whats-in-the-box.jpg" src="media/whats-in-the-box.mp4"></video><span>Play What’s in the Box, episode 4</span></a><figcaption><h3>What’s in the Box, episode 4</h3><p>An unboxing format with the same opening and close each time</p></figcaption></figure></div><div class="col"><figure><a class="clip" href="media/vxe-r1.mp4" data-title="VXE R1"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/vxe-r1.jpg" src="media/vxe-r1.mp4"></video><span>Play VXE R1</span></a><figcaption><h3>VXE R1</h3><p>A motion graphic that draws the mouse from its outline. <a href="https://www.instagram.com/meckeyshq/reel/DgH6DFQyq0R/">See the live post</a></p></figcaption></figure></div><div class="col"><figure><a class="clip" href="media/diwali-aula.mp4" data-title="Only 3 days left"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/diwali-aula.jpg" src="media/diwali-aula.mp4"></video><span>Play Only 3 days left</span></a><figcaption><h3>Only 3 days left</h3><p>Diwali 2026 sale: a countdown ad for the Aula M75</p></figcaption></figure></div></div><h3 class="onig">On Meckeys’ Instagram</h3><div class="covs"><a href="https://www.instagram.com/meckeyshq/reel/DfkAr-OpXJ9/"><img src="media/live-kb-dark.jpg" alt="Backlit black and grey keyboard on a blue desk mat" loading="lazy"></a><a href="https://www.instagram.com/meckeyshq/p/DeHZmeuJK4w/"><img src="media/live-giveaway.jpg" alt="Meckeys giveaway post with keyboard, mousepad and mouse" loading="lazy"></a><a href="https://www.instagram.com/meckeyshq/p/DdjLO8Jid5a/"><img src="media/live-keycaps.jpg" alt="Mint and white keycap set" loading="lazy"></a></div></div></section>
+
+<section class="track site" id="websites"><div class="stick">
+  <div><h2>Two brand sites I helped build</h2><p class="lede"><a href="https://arixa.in/mouse/astra">arixa.in</a> is the home of the Astra and Arixa’s keyboards.</p></div>
+  <a class="phones" href="https://arixa.in/mouse/astra" aria-label="Open the Astra page on arixa.in"><span class="ph"><i><img src="media/site-arixa-inside.jpg" alt="What’s inside the Astra, on arixa.in" loading="lazy"></i></span><span class="ph mid"><i><img src="media/site-arixa-page.jpg" alt="The Astra product page on arixa.in" width="780" height="4500" loading="lazy"></i></span><span class="ph"><i><img src="media/site-arixa-hub.jpg" alt="Configure your Astra, on arixa.in" loading="lazy"></i></span></a>
+</div></section>
+
+<section id="mirage"><div class="track site flipd"><div class="stick">
+  <div><h2>The Mirage Store</h2><p>An online luxury fashion and sneaker retailer in India. I was Founder’s Office Associate there from September 2025 to April 2026.</p><p>I managed e-commerce operations for more than 20,000 products across 20–30 brands, made social and promotional content, and handled customer orders. I also contributed to building <a href="https://themirage.store/">the site</a> and wrote blog articles for it.</p></div>
+  <a class="phones" href="https://themirage.store/" aria-label="Open themirage.store"><span class="ph"><i><img src="media/site-mirage-mens.jpg" alt="The men’s page on themirage.store" loading="lazy"></i></span><span class="ph mid"><i><img src="media/site-mirage-page.jpg" alt="The Mirage Store home page in December 2026" width="692" height="4406" loading="lazy"></i></span><span class="ph"><i><img src="media/site-mirage-product.jpg" alt="A handbag product page on themirage.store" loading="lazy"></i></span></a>
+</div></div>
+<div class="feed2"><div class="pad"><h2>On Mirage’s Instagram now</h2><p class="lede" style="margin-top:14px;max-width:none">Carousels and reels the brand has posted since my time there ended in April 2026.</p></div>
+  <div class="rail"><figure class="set"><div class="slides"><img src="media/mirage-faq-1.jpg" alt="You asked, we answered" loading="lazy" decoding="async"><img src="media/mirage-faq-2.jpg" alt="Are all products at The Mirage 100% authentic?" loading="lazy" decoding="async"><img src="media/mirage-faq-3.jpg" alt="How does The Mirage verify authenticity?" loading="lazy" decoding="async"><img src="media/mirage-faq-4.jpg" alt="Do products come with original packaging?" loading="lazy" decoding="async"><img src="media/mirage-faq-5.jpg" alt="What is The Mirage Verified?" loading="lazy" decoding="async"><img src="media/mirage-faq-6.jpg" alt="Can I cancel my order?" loading="lazy" decoding="async"></div><figcaption><h3>You Asked, We Answered</h3><p>Buyers’ questions about authenticity and orders. <a href="https://www.instagram.com/themirage.store/p/DcyRWbaiSyc/">See the live post</a></p></figcaption></figure></div>
+  <div class="rail"><figure class="set"><div class="slides"><img src="media/mirage-quiz-1.jpg" alt="Let’s test your knowledge on luxury" loading="lazy" decoding="async"><img src="media/mirage-quiz-2.jpg" alt="Caviar: Chanel’s pebbled leather" loading="lazy" decoding="async"><img src="media/mirage-quiz-3.jpg" alt="GHW: gold hardware" loading="lazy" decoding="async"><img src="media/mirage-quiz-4.jpg" alt="Sellier: a structured Hermès construction" loading="lazy" decoding="async"><img src="media/mirage-quiz-5.jpg" alt="PM: petit modèle" loading="lazy" decoding="async"><img src="media/mirage-quiz-6.jpg" alt="Touret: the turn-lock on a Birkin" loading="lazy" decoding="async"></div><figcaption><h3>Test your knowledge on luxury</h3><p>The words collectors use, one to a slide. <a href="https://www.instagram.com/themirage.store/p/DgM_j2Pkg0N/">See the live post</a></p></figcaption></figure><figure class="set"><div class="slides"><img src="media/mirage-bags-1.jpg" alt="Single, taken, Tabby" loading="lazy" decoding="async"><img src="media/mirage-bags-2.jpg" alt="Single, taken, Birkin" loading="lazy" decoding="async"><img src="media/mirage-bags-3.jpg" alt="Single, taken, Lady Dior" loading="lazy" decoding="async"><img src="media/mirage-bags-4.jpg" alt="Single, taken, Classic Flap" loading="lazy" decoding="async"><img src="media/mirage-bags-5.jpg" alt="Single, taken, Le Bambino" loading="lazy" decoding="async"></div><figcaption><h3>Single, taken, Birkin</h3><p><a href="https://www.instagram.com/themirage.store/p/Df7DNAwn31v/">See the live post</a></p></figcaption></figure></div>
+  <div class="pad"><div class="reels"><figure><a class="clip" href="media/mirage-decisions.mp4" data-title="Will Paru find love?"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/mirage-decisions.jpg" src="media/mirage-decisions.mp4"></video><span>Play Will Paru find love?</span></a><figcaption><h3>Will Paru find love?</h3><p>A split-screen search for the right bag. <a href="https://www.instagram.com/themirage.store/reel/DdbvykwJlNp/">See the live post</a></p></figcaption></figure><figure><a class="clip" href="media/mirage-pamper.mp4" data-title="Let us pamper you"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/mirage-pamper.jpg" src="media/mirage-pamper.mp4"></video><span>Play Let us pamper you</span></a><figcaption><h3>Let us pamper you</h3><p>A quiet unboxing in low light. <a href="https://www.instagram.com/themirage.store/reel/Dd8KKlhJkL0/">See the live post</a></p></figcaption></figure><figure><a class="clip" href="media/mirage-founder.mp4" data-title="Meet the co-founder"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="media/mirage-founder.jpg" src="media/mirage-founder.mp4"></video><span>Play Meet the co-founder</span></a><figcaption><h3>Meet the co-founder</h3><p>What Mirage is, told in an interview. <a href="https://www.instagram.com/themirage.store/reel/DdJo9SOpVnf/">See the live post</a></p></figcaption></figure></div></div>
+</div></section>
 
 <section class="write pad" id="writing"><div class="in"><h2>What I write on LinkedIn</h2><p class="lede" style="margin-top:16px">Short posts about AI, startups and work, from my own profile in 2026.</p><div><article class="post pa"><h3>The biggest companies of the next decade probably won't be software companies.</h3><div><p>YC's advice right now is one line: stop selling the software. Use it yourself and sell the finished work.</p><p>Don't sell tools to accountants. Be the accounting firm.<br>Don't sell software to law firms. Be the law firm.</p><p>Service firms keep about 30 cents of every dollar. AI pushes that past 50.<br>Software money at service prices.</p></div><a href="https://www.linkedin.com/posts/ayush-raj-mohapatra-9838761b8_the-biggest-companies-of-the-next-decade-activity-7535499409762119680-b_t8">See it on LinkedIn</a></article><article class="post pb"><h3>A company gave employees unlimited AI access with zero spending limits.</h3><div><p>Another made AI usage a leaderboard.<br>Low usage looked bad.<br>So people left AI agents running all day doing nothing.</p><p>AI was supposed to replace humans.</p><p>Instead humans optimized the metric and burned millions doing it.</p><p>Peak corporate intelligence.</p></div><a href="https://www.linkedin.com/posts/ayush-raj-mohapatra-9838761b8_ai-artificialintelligence-futureofwork-activity-7466010790572072960-zfB3">See it on LinkedIn</a></article><article class="post pc"><h3>Everyone is building AI apps.</h3><div><p>But building an app with a few prompts doesn't mean you've built a business.</p><p>Most founders don't spend enough time understanding the Indian market, talking to customers, or patiently improving based on feedback.</p><p>Innovation isn't about using AI.<br>Innovation is solving a real problem that people face every day.</p><p>If your product doesn't make someone's life easier, it's just another app.<br>Build for people, not for hype.</p></div><a href="https://www.linkedin.com/posts/ayush-raj-mohapatra-9838761b8_everyone-is-building-ai-apps-but-building-activity-7481549860567990272-m20t">See it on LinkedIn</a></article></div>
   <div class="talks" id="speaking"><h2>Speaking to students about AI</h2>
@@ -184,14 +207,14 @@ dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:1
   <div class="over"><div class="last pad"><div class="say" id="bye"><h2 style="font-size:clamp(46px,6.4vw,96px)">I’m looking for a full&#8209;time remote role</h2><div class="reach"><p class="lede">Based in India.</p><a class="btn" href="mailto:ayushdirectline@gmail.com">ayushdirectline@gmail.com</a><p class="lede"><a href="tel:+919348720277">+91 93487 20277</a><a href="https://www.linkedin.com/in/ayush-raj-mohapatra-9838761b8">LinkedIn</a></p></div></div></div></div>
 </footer>
 
-<nav class="tl" aria-label="Sections"><output aria-hidden="true">00:00:00</output><div class="clips"><a href="#top" style="--c:#ff4a1c">Intro</a><a href="#astra" style="--c:#8fd3bd">Astra</a><a href="#meckeys" style="--c:#e0665a">Meckeys</a><a href="#websites" style="--c:#d9cfc4">Websites</a><a href="#writing" style="--c:#f4efe9">Writing</a><a href="#cynchrony" style="--c:#ff9a7d">Cynchrony</a><a href="#contact" style="--c:#ff4a1c">Contact</a><b></b></div></nav>
+<nav class="tl" aria-label="Sections"><output aria-hidden="true">00:00:00</output><div class="clips"><a href="#top" style="--c:#a5e3d0">Intro</a><a href="#astra" style="--c:#63bfa7">Astra</a><a href="#meckeys" style="--c:#dd6f7a">Meckeys</a><a href="#carousels" style="--c:#c7b2bd">Carousels</a><a href="#websites" style="--c:#8ccdbb">Websites</a><a href="#mirage" style="--c:#cf8296">Mirage</a><a href="#writing" style="--c:#9db7e6">Writing</a><a href="#cynchrony" style="--c:#7f97cf">Cynchrony</a><a href="#contact" style="--c:#a5e3d0">Contact</a><b></b></div></nav>
 
 <dialog id="player" aria-label="Video player"><header><span id="ptitle"></span><button type="button" id="pclose">Close</button></header><video id="pvideo" controls playsinline></video></dialog>
 
 <script>{
 const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)],cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,t)=>a+(b-a)*t,ease=t=>t*t*(3-2*t);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still)document.documentElement.classList.add('still');
-const N={flags:4,chest:6,chakra:9,archer:10,arena:18,orange:6,crimson:5,teal:10,arion:54,switch:24},F={};
+const N={flags:4,chest:6,chakra:9,archer:10,arena:18,board:6,crimson:5,teal:10,arion:54,switch:24},F={};
 /* six frames to a sheet, three across */
 const load=k=>F[k]||(F[k]=Array.from({length:Math.ceil(N[k]/6)},(_,i)=>{const m=new Image;m.decoding='async';const u=`seq/${k}-${i+1}.jpg`;m.onload=()=>{dirty=true;backup()};m.onerror=()=>{m.onerror=null;setTimeout(()=>{m.src=u+'?r'},900)};m.src=u;return m}));
 const at=(k,t)=>{const f=load(k),i=Math.round(cl(t)*(N[k]-1));for(let d=0;d<N[k];d++)for(const j of[i-d,i+d]){const m=j>=0&&j<N[k]&&f[Math.floor(j/6)];if(m&&m.naturalWidth){const w=m.naturalWidth/3,h=m.naturalHeight/2;return{m,x:j%3*w,y:Math.floor(j%6/3)*h,width:w,height:h}}}};
@@ -201,8 +224,8 @@ const cover=(x,m,l,t,w,h,z=1)=>{const s=Math.max(w/m.width,h/m.height)*z,a=w/s,b
 
 /* the film as one, two or three vertical frames */
 const cut={
- l:[['archer',.34],['arena',.7],['orange',1]],c:[['chakra',.3],['arena',.66],['teal',1]],r:[['flags',.12],['chest',.26],['arena',.62],['crimson',1]],
- one:[['chakra',.2],['archer',.36],['arena',.68],['orange',.8],['teal',1]]};
+ l:[['archer',.34],['arena',.7],['board',1]],c:[['chakra',.3],['arena',.66],['teal',1]],r:[['flags',.12],['chest',.26],['arena',.62],['crimson',1]],
+ one:[['chakra',.2],['archer',.36],['arena',.68],['board',.8],['teal',1]]};
 const shot=(k,q)=>{let a=0;for(const[n,b]of cut[k]){if(q<=b||b===1)return at(n,(q-a)/(b-a));a=b}};
 function film(x,q,now){const n=cl(Math.round(W/(H*.5625)),1,3),set=n===1?['one']:n===2?['l','c']:['l','c','r'],g=n>1?3:0,w=(W-g*(n-1))/n,z=1.03+(still?0:.025*Math.sin(now/1700));
  set.forEach((k,i)=>{const m=shot(k,q);if(m)cover(x,m,Math.floor(i*(w+g)),0,Math.ceil(w),H,z+i*.004)})}
@@ -218,8 +241,8 @@ function letters(id,box,back){const c=$(id);return(p,now)=>{if(!G)return;const x
  x.clearRect(0,0,W,H);if(!back&&!still)intro.style.opacity=1-cl((p-.01)/.035);
  if(e>=1){x.fillStyle='#050505';x.fillRect(0,0,W,H);film(x,q,now);if(!back&&!still)dim(x);return}
  const g=Math.max(W*.05,16),top=back?22:70,room=Math.max(90,box()-top-18),sx=(W-2*g)/G.w,sy=Math.min(room/G.up,sx*(W<821?3.5:2.3)),y0=top+(room-G.up*sy)*.5,fx=g+G.fx*sx,fy=y0+G.up*sy*.4,Z=Math.exp(Math.pow(e,1.5)*Math.log(3*W/(G.sw*sx)));
- x.save();x.translate(fx,fy);x.scale(Z,Z);x.translate(-fx,-fy);x.translate(g,y0);x.scale(sx,sy);x.font=FN;x.fillStyle='#14100e';x.fillText(T,G.l,G.up);x.restore();
- x.globalCompositeOperation='source-atop';film(x,q,now);x.globalCompositeOperation='destination-over';x.fillStyle='#ff4a1c';x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over'}}
+ x.save();x.translate(fx,fy);x.scale(Z,Z);x.translate(-fx,-fy);x.translate(g,y0);x.scale(sx,sy);x.font=FN;x.fillStyle='#0c2a24';x.fillText(T,G.l,G.up);x.restore();
+ x.globalCompositeOperation='source-atop';film(x,q,now);/* lift the shadows so the name stands off the dark ground */const a=1-cl(e/.55);if(a>0){const l=x.createLinearGradient(0,y0,0,y0+G.up*sy);l.addColorStop(0,`rgba(88,150,134,${a})`);l.addColorStop(1,`rgba(40,92,80,${a})`);x.globalCompositeOperation='lighten';x.globalAlpha=1;x.fillStyle=l;x.fillRect(0,0,W,H);x.globalCompositeOperation='destination-in';x.save();x.translate(fx,fy);x.scale(Z,Z);x.translate(-fx,-fy);x.translate(g,y0);x.scale(sx,sy);x.font=FN;x.fillStyle='#000';x.fillText(T,G.l,G.up);x.restore()}x.globalCompositeOperation='source-over'}}
 
 /* one product, centred, edges melting into the ground */
 function spin(id,k,soft){const c=$(id);return p=>{const r=c.getBoundingClientRect(),w=c.clientWidth,h=c.clientHeight,x=fit(c,w,h),m=at(k,p);x.clearRect(0,0,w,h);if(!m)return;const s=soft?Math.max(h/m.height,Math.min(1.25*w/m.width,h/m.height)):Math.min(w/m.width,h/m.height),a=m.width*s,b=m.height*s;x.drawImage(m.m,m.x+1,m.y+1,m.width-2,m.height-2,(w-a)/2,(h-b)/2,a,b);
@@ -234,7 +257,7 @@ function dots(p){const w=dotc.clientWidth,h=dotc.clientHeight;if(w<50||h<50)retu
   sheet=mk(X,Y);sheet.pic=!!m;const s=sheet.getContext('2d'),d=Math.max(1,cell*.74);line=mk(X,Math.ceil(cell)),l=line.getContext('2d');for(let i=0;i<cols;i++)l.fillRect(i*cell,0,d,d);const lastN=100000-(rows-1)*cols;for(let k=0;k<rows;k++){const w=k<rows-1?X:Math.max(1,Math.round(lastN*cell));s.drawImage(line,0,0,w,line.height,0,k*cell,w,line.height)}s.globalCompositeOperation='source-in';s.imageSmoothingEnabled=false;s.drawImage(tiny,0,0,cols*cell,rows*cell)}
  x.clearRect(0,0,X,Y);const n=Math.floor(cl(p*1.12)*100000),full=Math.floor(n/cols)*cell,part=(n%cols)*cell;if(full>=1)x.drawImage(sheet,0,0,X,Math.floor(full),0,0,X,Math.floor(full));if(part>=1)x.drawImage(sheet,0,Math.floor(full),Math.ceil(part),Math.ceil(cell),0,Math.floor(full),Math.ceil(part),Math.ceil(cell))}
 
-const intro=$('.intro'),strip=$('#strip'),row=$('.row'),cards=$$('.row>*'),fan=$$('.fan img'),flip=$('#flip'),wall=$('#wall'),colz=$$('.col'),posts=$$('.post'),lists=$$('.tools ul');
+const intro=$('.intro'),strip=$('#strip'),row=$('.row'),cards=$$('.row>*'),fan=$$('.fan img'),rails=$$('.rail'),wall=$('#wall'),colz=$$('.col'),posts=$$('.post'),lists=$$('.tools ul');
 const say=$('#say'),bye=$('#bye');
 const jobs=[
  {el:$('.hero'),f:letters('#open',()=>say.offsetTop||H*.7),live:1},
@@ -243,12 +266,13 @@ const jobs=[
   const e=still?1:ease(cl(p*1.5)),sp=Math.min(w*.8,(W-w-30)/6.4);fan.forEach((m,i)=>{const k=i-3;m.style.transform=`translate(${k*sp*e}px,${k*k*4.5*e+(1-e)*(i*3)}px) rotate(${k*5.5*e+(1-e)*(i%2?2:-2)}deg)`;m.style.zIndex=9-i})}},
  {el:$('#meckeys'),f:spin('#arion','arion',1)},
  {el:$('#switch'),s:1,f:(f=>p=>f(cl((p-.08)/.7)))(spin('#swc','switch'))},
- {el:$('#websites'),f:p=>{if(still)return;for(const a of flip.children){const r=a.getBoundingClientRect();a.style.transform=W<821?`perspective(1100px) rotateX(${(1-ease(cl((H*1.02-r.top)/(H*.55))))*46}deg)`:''}if(W<821)return;const t=ease(cl((p-.36)/.26)),i=1-ease(cl((p+.0001)/.16));flip.style.transform=`rotateX(${t*180+i*38}deg) scale(${1-.12*Math.sin(t*Math.PI)-i*.08})`}},
+ ...$$('.site').map(el=>{const [a,m,b]=$$('.ph',el),im=$('img',m);return{el,f:p=>{if(still)return;if(W<821){const r=a.parentNode.getBoundingClientRect();p=cl((H*.66-r.top)/(H*.66+r.height*.4))}
+  const o=ease(cl(p*2.2)),t=ease(cl((p-.12)/.8));a.style.transform=`translate3d(${(1-o)*46}%,${(1-t)*9-4}%,0) rotateY(${mix(48,16,o)}deg)`;b.style.transform=`translate3d(${-(1-o)*46}%,${t*9-5}%,0) rotateY(${-mix(48,16,o)}deg)`;m.style.transform=`translateZ(${mix(-60,40,o)}px)`;im.style.transform=`translate3d(0,${-t*Math.max(0,im.offsetHeight-m.offsetHeight)}px,0)`}}}),
  {el:$('#cynchrony'),f:p=>dots(still?1:p)},
- {el:$('.end'),s:1,f:letters('#close',()=>H-bye.offsetHeight-96,1),live:1}];
+ {el:$('.end'),s:1,f:letters('#close',()=>H-bye.offsetHeight-112,1),live:1}];
 for(const j of jobs)j.p=0;
 
-function measure(){W=document.documentElement.clientWidth;H=$('.stick').clientHeight||innerHeight;D=Math.min(devicePixelRatio||1,W<700?2:1.75);if(!still)strip.style.height=row.scrollWidth-W+H+'px';marks=null;dirty=true}
+function measure(){W=document.documentElement.clientWidth;H=$('.stick').clientHeight||innerHeight;D=Math.min(devicePixelRatio||1,W<700?2:1.75);if(!still)strip.style.height=row.scrollWidth-W+H+'px';const gut=Math.max(W*.05,16);rails.forEach(e=>{e.run=W<821||still?0:Math.max(0,e.scrollWidth-W);e.caps=$$('.set',e).map(f=>{const c=$('figcaption',f);if(!e.run)c.style.transform='';return{c,x:f.offsetLeft-gut,room:Math.max(0,f.offsetWidth-c.offsetWidth)}})});marks=null;dirty=true}
 
 /* timeline */
 const tl=$$('.clips a'),head=$('.clips b'),out=$('.tl output');let marks;const RUN=533.3;
@@ -262,14 +286,15 @@ function tick(now){requestAnimationFrame(tick);if(!document.hidden)draw(now)}
 const backup=()=>setTimeout(()=>{if(performance.now()-beat>150)draw(performance.now())},60);
 function draw(now){beat=performance.now();const y=scrollY;let busy=dirty||y!==lastY;
  for(const j of jobs){const r=j.el.getBoundingClientRect();if(r.bottom<-H*.2||r.top>H*1.2)continue;const to=still?j.s||0:cl(-r.top/Math.max(1,r.height-H));const d=to-j.p;const on=Math.abs(d)>.0002;if(j.seen&&!still)j.p+=d*.16;else j.p=to;j.seen=1;if(on||dirty||y!==lastY||(j.live&&!still&&!(j.n=(j.n||0)+1&1)))j.f(j.p,now)}
- if(busy&&!still){let r=wall.getBoundingClientRect();if(r.bottom>0&&r.top<H){const t=1-cl((H-r.top)/r.height),v=W<821?[0,.12,0]:[.1,.34,.2];colz.forEach((c,i)=>c.style.transform=`translate3d(0,${t*v[i]*H}px,0)`)}
+ if(busy&&!still){let r=wall.getBoundingClientRect();if(r.bottom>0&&r.top<H){const t=1-cl((H-r.top)/r.height),v=W<821?[0,.06,0]:[.1,.34,.2];colz.forEach((c,i)=>c.style.transform=`translate3d(0,${t*v[i]*H}px,0)`)}
+  rails.forEach(e=>{if(!e.run){if(e.style.transform)e.style.transform='';return}const r=e.getBoundingClientRect();if(r.bottom<-H*.2||r.top>H*1.2)return;const a=Math.max(H*.36,H-r.height*.9),x=e.run*cl((a-r.top)/(a-H*.03));e.style.transform=`translate3d(${-x}px,0,0)`;for(const k of e.caps)k.c.style.transform=`translate3d(${cl(x-k.x,0,k.room)}px,0,0)`});
   posts.forEach((c,i)=>{const n=posts[i+1];if(n){const k=cl(1-(n.getBoundingClientRect().top-c.offsetTop*0-40)/(H*.8));c.style.transform=`scale(${1-.07*k})`}});
   r=lists[0].getBoundingClientRect();if(r.bottom>-200&&r.top<H+200){const t=cl((H-r.top)/(H*1.4));lists.forEach((u,i)=>{const run=Math.max(0,u.scrollWidth-W*.92);u.style.transform=`translate3d(${i?-run*(1-t)+W*.04:-run*t+W*.04}px,0,0)`})}}
  if(busy)timeline();dirty=false;lastY=y}
 
 /* silent previews near the middle of the screen, sound in the player */
-const vids=$$('.clip video');
-if(!still){setInterval(()=>{if(document.hidden||player.open)return;const c=vids.map(v=>{const r=v.getBoundingClientRect();return[v,Math.hypot((r.left+r.width/2-W/2)/W,(r.top+r.height/2-H/2)/H),r.width&&r.right>0&&r.left<W&&r.bottom>0&&r.top<H]}).sort((a,b)=>a[1]-b[1]),k=W<821?1:3;let n=0;for(const[v,,s]of c){if(s&&n<k){n++;if(v.paused)v.play().catch(()=>{})}else if(!v.paused)v.pause()}},350)}
+const vids=$$('.clip video,.mv');
+if(!still){setInterval(()=>{if(document.hidden||player.open)return;const c=vids.map(v=>{const r=v.getBoundingClientRect();return[v,Math.hypot((r.left+r.width/2-W/2)/W,(r.top+r.height/2-H/2)/H),r.width&&r.right>0&&r.left<W&&r.bottom>0&&r.top<H]}).sort((a,b)=>a[1]-b[1]),k=W<821?2:4;let n=0;for(const[v,,s]of c){if(s&&n<k){n++;if(v.paused)v.play().catch(()=>{})}else if(!v.paused)v.pause()}},350)}
 const player=$('#player'),pv=$('#pvideo');let from;
 document.addEventListener('click',e=>{const a=e.target.closest('.clip,.play');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();from=a;vids.forEach(v=>v.pause());$('#ptitle').textContent=a.dataset.title;pv.src=a.getAttribute('href');pv.poster=a.getAttribute('href').replace('.mp4','.jpg');player.showModal();pv.play().catch(()=>{})});
 $('#pclose').onclick=()=>player.close();player.addEventListener('click',e=>{if(e.target===player)player.close()});player.addEventListener('close',()=>{if(player.open)return;pv.pause();pv.removeAttribute('src');pv.load();from&&from.focus({preventScroll:true})});
@@ -278,7 +303,7 @@ $('#pclose').onclick=()=>player.close();player.addEventListener('click',e=>{if(e
 if(!still)row.addEventListener('focusin',e=>{const c=e.target.closest('.row>*');if(!c||!e.target.matches(':focus-visible'))return;const to=cl((c.offsetLeft+c.offsetWidth/2-W/2)/(row.scrollWidth-W));scrollTo({top:strip.getBoundingClientRect().top+scrollY+to*(strip.offsetHeight-H),behavior:'instant'})});
 
 /* frames: the opening first, the rest as they come near */
-['chakra','archer','flags','chest','arena','orange','crimson','teal'].forEach(load);
+['chakra','archer','flags','chest','arena','board','crimson','teal'].forEach(load);
 const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){load(e.target.id==='switch'?'switch':'arion');near.unobserve(e.target)}}),{rootMargin:'250% 0px'});near.observe($('#meckeys'));near.observe($('#switch'));
 const sized=new ResizeObserver(measure);sized.observe(document.body);addEventListener('resize',measure);
 measure();glyphs();requestAnimationFrame(tick);
