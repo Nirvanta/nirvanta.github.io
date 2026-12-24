@@ -1,0 +1,26 @@
+// One entry per film. Order here is the order on the page. Written by tools/add_film.py; safe to edit by hand.
+window.FILMS = [
+  {"id": "amrit-product", "room": "amrit", "title": "Product film", "line": "", "w": 1080, "h": 1920, "s": 27.7, "sound": true},
+  {"id": "amrit-water", "room": "amrit", "title": "Out of the water", "line": "", "w": 1080, "h": 1920, "s": 15.0, "sound": false},
+  {"id": "amrit-sharks", "room": "amrit", "title": "Stay tuned", "line": "", "w": 1080, "h": 1920, "s": 15.8, "sound": true},
+  {"id": "amrit-launch", "room": "amrit", "title": "Launch film", "line": "", "w": 1080, "h": 1920, "s": 46.0, "sound": true},
+  {"id": "astra-features", "room": "astra", "title": "Feature reel", "line": "", "w": 1080, "h": 1920, "s": 24.0, "sound": true},
+  {"id": "astra-swing", "room": "astra", "title": "Feel lighter", "line": "", "w": 1080, "h": 1920, "s": 8.6, "sound": true},
+  {"id": "astra-rim", "room": "astra", "title": "Rim light reveal", "line": "", "w": 1080, "h": 1920, "s": 9.0, "sound": true},
+  {"id": "astra-closeup", "room": "astra", "title": "Close up", "line": "", "w": 1080, "h": 1920, "s": 33.8, "sound": false},
+  {"id": "astra-bw", "room": "astra", "title": "Black and white film", "line": "", "w": 1080, "h": 1920, "s": 28.8, "sound": true},
+  {"id": "astra-story", "room": "astra", "title": "One against three", "line": "", "w": 1080, "h": 1920, "s": 30.9, "sound": true},
+  {"id": "astra-ad", "room": "astra", "title": "Launch ad", "line": "", "w": 720, "h": 1280, "s": 45.4, "sound": true},
+  {"id": "frost-turn", "room": "frost", "title": "Full turn", "line": "", "w": 1080, "h": 1920, "s": 17.0, "sound": false},
+  {"id": "frost-square", "room": "frost", "title": "Square ad", "line": "", "w": 1080, "h": 1080, "s": 14.5, "sound": true},
+  {"id": "peg-film", "room": "peg", "title": "Pegboard film", "line": "", "w": 1920, "h": 1080, "s": 25.9, "sound": false},
+  {"id": "peg-teaser", "room": "peg", "title": "Coming soon teaser", "line": "", "w": 1080, "h": 1080, "s": 16.9, "sound": false},
+  {"id": "peg-showcase", "room": "peg", "title": "Showcase", "line": "", "w": 1080, "h": 1080, "s": 17.0, "sound": false},
+  {"id": "peg-white", "room": "peg", "title": "White showcase", "line": "", "w": 1080, "h": 1080, "s": 17.0, "sound": false},
+  {"id": "switch-school", "room": "switch", "title": "Switch School, episode 1", "line": "What happens inside a mechanical switch when you press a key.", "w": 1080, "h": 1920, "s": 47.5, "sound": true},
+  {"id": "box-chips", "room": "keycaps", "title": "Box from chips", "line": "", "w": 1080, "h": 1920, "s": 6.5, "sound": true},
+  {"id": "box-reveal", "room": "keycaps", "title": "Box reveal", "line": "", "w": 1080, "h": 1920, "s": 7.0, "sound": true},
+  {"id": "keycap-drop", "room": "keycaps", "title": "Keycap drop", "line": "", "w": 1080, "h": 1920, "s": 7.5, "sound": true},
+  {"id": "keycap-follow", "room": "keycaps", "title": "Keycaps spell it out", "line": "", "w": 1080, "h": 1920, "s": 7.2, "sound": true},
+  {"id": "pen-story", "room": "pen", "title": "The steadier line", "line": "A short story told in 3D. One shaky line, a pen that feels it, and a steadier second try.", "w": 1080, "h": 1920, "s": 33.7, "sound": true}
+];

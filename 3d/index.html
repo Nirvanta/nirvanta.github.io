@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ayush Mohapatra, 3D product films</title>
+<link rel="canonical" href="https://nirvanta.github.io/3d/">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nirvanta.github.io/3d/"><meta property="og:title" content="Ayush Mohapatra, 3D product films"><meta property="og:description" content="3D product films and renders by Ayush Mohapatra. Turn the table, type on the keyboard, press the switch and take the pen apart.">
+<meta property="og:image" content="https://nirvanta.github.io/3d/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A gaming mouse, a mousepad and a keyboard standing on a dark turntable">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="3D product films and renders by Ayush Mohapatra: mousepads, a gaming mouse, keyboards, pegboards and a hand rehabilitation pen.">
+<meta name="theme-color" content="#04214a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2304214a'/%3E%3Cellipse cx='16' cy='20' rx='11' ry='4.5' fill='none' stroke='%23eaf4ff' stroke-width='2'/%3E%3Crect x='11' y='7' width='10' height='12' rx='2.5' fill='%23eaf4ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<a class="skip" href="#amrit">Skip to the work</a>
+<div id="paper" aria-hidden="true"></div>
+<header>
+  <a class="me" href="#top">Ayush Mohapatra</a>
+  <button id="dial" aria-expanded="false" aria-controls="index"><span>Index</span><svg viewBox="-30 -30 60 60" aria-hidden="true"></svg></button>
+</header>
+<nav id="index" aria-label="Products" inert><ol></ol></nav>
+<main>
+  <section id="top">
+    <div class="pin">
+      <p class="name" id="front" aria-hidden="true"><span>Amrit</span></p>
+      <canvas id="ring" tabindex="0" role="img" aria-label="Seven products standing on one turntable. Use the left and right arrow keys to turn it."></canvas>
+      <div class="intro"><h1>I’m Ayush. I make 3D films and renders for products.</h1><p>Drag or scroll to turn the table.</p></div>
+      <a class="go" id="go" href="#amrit">See Amrit</a>
+    </div>
+  </section>
+  <div id="rooms"></div>
+  <section id="contact">
+    <h2>Want your product in 3D?</h2>
+    <canvas id="family" aria-hidden="true"></canvas>
+    <ul>
+      <li><a href="mailto:ayushdirectline@gmail.com">ayushdirectline@gmail.com</a></li>
+      <li><a href="tel:+919348720277">+91 93487 20277</a></li>
+      <li><a href="https://www.linkedin.com/in/ayush-raj-mohapatra-9838761b8">LinkedIn</a></li>
+      <li><a href="https://nirvanta.github.io/">Brand and video portfolio</a></li>
+    </ul>
+    <p class="small">Based in India. I plan, render, animate and edit these with Blender, three.js and AI tools. The Astra is rendered from Arixa’s own product file. Switch sounds are public-domain recordings from Freesound.</p>
+  </section>
+</main>
+<dialog id="player" aria-label="Film player">
+  <video playsinline controls></video>
+  <div class="bar"><p></p><button data-step="-1" aria-label="Previous film">Previous</button><button data-step="1" aria-label="Next film">Next</button><button data-close>Close</button></div>
+</dialog>
+<script src="rooms.js"></script>
+<script src="films.js"></script>
+<script src="live.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
